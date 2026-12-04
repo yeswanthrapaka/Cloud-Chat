@@ -1,0 +1,6 @@
+{
+  "name": "CloudChat",
+  "description": "Distributed real-time enterprise messaging platform with Socket.IO, RBAC, Gemini AI thread intelligence, and live observability.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
